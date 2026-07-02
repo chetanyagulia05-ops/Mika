@@ -1,0 +1,2 @@
+# Mika
+An AI companion
